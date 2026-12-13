@@ -2,7 +2,7 @@
 # After each release: update version/sha256 here, copy into the tap repo, push.
 cask "under-control" do
   version "0.1.0"
-  sha256 "fbfa178c9ac5d2036aae300737cae6faade54778967ad2a1557adc32564dad56"
+  sha256 "7c654294253591ebd3e9fca3d6f653ce34a4af9df3ebc6799de044051fd59a10"
 
   # Binaries ship from the public tap repo so downloads stay public if the
   # source repo is private (needed for a future Pro edition).
