@@ -9,7 +9,7 @@ cask "knob-control" do
   desc "Menu-bar per-app volume, routing, and device effects for macOS"
   homepage "https://github.com/jonavison/knob-control"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "KnobControl.app"
 
