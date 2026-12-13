@@ -2,7 +2,7 @@
 # After each release: update version/sha256 here, copy into the tap repo, push.
 cask "knob-control" do
   version "0.1.0"
-  sha256 "07b33edee2dcc5b2a42c3dbc87f901dc09f3a6d9a16a8a29a0fa0c0a024e76f1"
+  sha256 "fbfa178c9ac5d2036aae300737cae6faade54778967ad2a1557adc32564dad56"
 
   # Binaries ship from the public tap repo so downloads stay public if the
   # source repo is private (needed for a future Pro edition).
