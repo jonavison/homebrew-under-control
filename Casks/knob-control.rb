@@ -4,10 +4,12 @@ cask "knob-control" do
   version "0.1.0"
   sha256 "07b33edee2dcc5b2a42c3dbc87f901dc09f3a6d9a16a8a29a0fa0c0a024e76f1"
 
-  url "https://github.com/jonavison/knob-control/releases/download/v#{version}/KnobControl-#{version}.zip"
+  # Binaries ship from the public tap repo so downloads stay public if the
+  # source repo is private (needed for a future Pro edition).
+  url "https://github.com/jonavison/homebrew-knob-control/releases/download/v#{version}/KnobControl-#{version}.zip"
   name "KnobControl"
   desc "Menu-bar per-app volume, routing, and device effects for macOS"
-  homepage "https://github.com/jonavison/knob-control"
+  homepage "https://github.com/jonavison/homebrew-knob-control"
 
   depends_on macos: :tahoe
 
