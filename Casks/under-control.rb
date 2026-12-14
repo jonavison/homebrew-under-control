@@ -1,8 +1,8 @@
 # Source of truth for the jonavison/homebrew-under-control tap.
 # After each release: update version/sha256 here, copy into the tap repo, push.
 cask "under-control" do
-  version "0.1.2"
-  sha256 "209fb9599e348c702255e34b10e177047e4e358ed32a81f174b09f1b531989ca"
+  version "0.1.3"
+  sha256 "0de55fe90df3ebde38c1a4985d46e91102f6ded728df1d4daccb63e43f8e560c"
 
   # Binaries ship from the public tap repo so downloads stay public if the
   # source repo is private (needed for a future Pro edition).
